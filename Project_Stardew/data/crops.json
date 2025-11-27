@@ -1,0 +1,35 @@
+{
+    "turnip": {
+        "name": "Turnip",
+        "days_to_mature": 3,
+        "stages": [
+            {
+                "name": "seed",
+                "day_threshold": 0,
+                "color": [150, 150, 100],
+                "radius": 4
+            },
+            {
+                "name": "sprout",
+                "day_threshold": 1,
+                "color": [100, 200, 100],
+                "radius": 4
+            },
+            {
+                "name": "mature",
+                "day_threshold": 3,
+                "color": [0, 200, 0],
+                "radius": 6
+            }
+        ],
+        "harvest": {
+            "item_id": "turnip",
+            "quantity": 1,
+            "min_quantity": 1,
+            "max_quantity": 1
+        },
+        "requires_water": false,
+        "season": ["spring", "fall"]
+    }
+}
+

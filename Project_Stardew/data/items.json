@@ -1,0 +1,97 @@
+{
+    "turnip": {
+        "name": "Turnip",
+        "type": "crop",
+        "category": "vegetable",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": false,
+        "sell_price": 50,
+        "description": "A common root vegetable."
+    },
+    "turnip_seed": {
+        "name": "Turnip Seed",
+        "type": "seed",
+        "category": "seed",
+        "is_giftable": false,
+        "is_plantable": true,
+        "is_consumable": false,
+        "plant_result": "turnip",
+        "tool_class": "seeds",
+        "sell_price": 10,
+        "description": "Plant to grow turnips."
+    },
+    "hoe": {
+        "name": "Hoe",
+        "type": "tool",
+        "category": "tool",
+        "is_giftable": false,
+        "is_plantable": false,
+        "is_consumable": false,
+        "tool_class": "hoe",
+        "sell_price": 200,
+        "description": "A tool for tilling soil."
+    },
+    "watering_can": {
+        "name": "Watering Can",
+        "type": "tool",
+        "category": "tool",
+        "is_giftable": false,
+        "is_plantable": false,
+        "is_consumable": false,
+        "tool_class": "watering_can",
+        "sell_price": 150,
+        "description": "Water your crops to help them grow."
+    },
+    "flower": {
+        "name": "Flower",
+        "type": "forage",
+        "category": "flower",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": false,
+        "sell_price": 30,
+        "description": "A beautiful wildflower."
+    },
+    "stone": {
+        "name": "Stone",
+        "type": "resource",
+        "category": "mineral",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": false,
+        "sell_price": 5,
+        "description": "A common stone."
+    },
+    "book": {
+        "name": "Book",
+        "type": "item",
+        "category": "misc",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": false,
+        "sell_price": 100,
+        "description": "A good book to read."
+    },
+    "egg": {
+        "name": "Egg",
+        "type": "product",
+        "category": "animal_product",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": true,
+        "sell_price": 40,
+        "description": "A fresh egg from a chicken."
+    },
+    "weed": {
+        "name": "Weed",
+        "type": "forage",
+        "category": "plant",
+        "is_giftable": true,
+        "is_plantable": false,
+        "is_consumable": false,
+        "sell_price": 1,
+        "description": "An unwanted plant."
+    }
+}
+

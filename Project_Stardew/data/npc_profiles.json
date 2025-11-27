@@ -1,0 +1,42 @@
+{
+    "Penny": {
+        "description": "A bookish introvert who loves teaching.",
+        "base_stats": {
+            "energy": 100,
+            "hunger": 100,
+            "social": 50,
+            "fun": 80
+        },
+        "decay_rates": {
+            "energy": 0.5,
+            "hunger": 1.0,
+            "social": 0.2,
+            "fun": 0.1
+        },
+        "friendship": {
+            "loves": ["Turnip", "Book"],
+            "likes": ["Flower"],
+            "hates": ["Stone", "Weed"]
+        }
+    },
+    "Alex": {
+        "description": "An energetic athlete who gets hungry fast.",
+        "base_stats": {
+            "energy": 120,
+            "hunger": 100,
+            "social": 80,
+            "fun": 50
+        },
+        "decay_rates": {
+            "energy": 0.8,
+            "hunger": 2.5,
+            "social": 1.0,
+            "fun": 0.5
+        },
+        "friendship": {
+            "loves": ["Egg"],
+            "likes": ["Turnip"],
+            "hates": ["Book"]
+        }
+    }
+}

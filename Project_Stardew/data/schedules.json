@@ -1,0 +1,25 @@
+{
+    "Penny": {
+        "default": {
+            "09": "go_to_library",
+            "10": "teach_kids",
+            "11": "teach_kids",
+            "12": "teach_kids",
+            "13": "eat_lunch_library",
+            "16": "walk_home",
+            "22": "sleep"
+        },
+        "raining": {
+            "09": "stay_home_reading",
+            "22": "sleep"
+        }
+    },
+    "Alex": {
+        "default": {
+            "07": "lift_weights_room",
+            "08": "stand_outside_house",
+            "13": "lift_weights_room",
+            "22": "sleep"
+        }
+    }
+}

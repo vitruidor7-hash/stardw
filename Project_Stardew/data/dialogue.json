@@ -1,0 +1,33 @@
+{
+    "Penny": {
+        "default": [
+            "Hi there.",
+            "It's a peaceful day."
+        ],
+        "idle": [ 
+            "I'm just thinking...",
+            "It's nice to take a break.",
+            "Do you need something?"
+        ],
+        "working": [
+            "I need to focus on the lesson.",
+            "Please don't run in the library."
+        ],
+        "sleeping": [
+            "(She is fast asleep...)",
+            "Zzz..."
+        ],
+        "go_to_library": [
+            "I'm running late for work!",
+            "Excuse me, I have to get to the library."
+        ],
+        "go_to_home": [
+            "I'm exhausted. Going home now.",
+            "See you tomorrow."
+        ],
+        "wander_randomly": [
+            "I love looking at the trees.",
+            "Have you visited the town square?"
+        ]
+    }
+}
